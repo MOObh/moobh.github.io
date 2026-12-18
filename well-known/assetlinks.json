@@ -1,8 +1,0 @@
-[{
-      "relation": ["delegate_permission/common.handle_all_urls"],
-      "target": {
-        "namespace": "android_app",
-        "package_name": "io.github.moobh.twa",
-        "sha256_cert_fingerprints": ["8A:4A:2B:3A:E9:D9:E4:BB:4A:AA:9C:22:B2:BF:52:1C:2E:AE:2C:AB:7F:70:AD:36:FF:3F:BA:FD:0E:26:10:BF"]
-      }
-    }]
