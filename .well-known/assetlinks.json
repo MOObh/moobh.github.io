@@ -1,13 +1,8 @@
-[
-  {
-    "relation": ["delegate_permission/common.handle_all_urls"],
-    "target": {
-      "namespace": "android_app",
-      "package_name": "io.github.moobh.twa",
-      "sha256_cert_fingerprints": [
-        "8A:4A:2B:3A:E9:D9:E4:BB:4A:AA:9C:22:B2:BF:52:1C:2E:AE:2C:AB:7F:70:AD:36:FF:3F:BA:FD:0E:26:10:BF",
-        "5C:34:F6:F0:2C:14:BF:35:AB:CC:1A:1F:5E:94:28:A2:C0:B8:7A:52:2C:1D:13:D5:82:D6:CB:81:DD:46:78:17"
-      ]
-    }
-  }
-]
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.moobh.twa",
+        "sha256_cert_fingerprints": ["5C:34:F6:F0:2C:14:BF:35:AB:CC:1A:1F:5E:94:28:A2:C0:B8:7A:52:2C:1D:13:D5:82:D6:CB:81:DD:46:78:17"]
+      }
+    }]
